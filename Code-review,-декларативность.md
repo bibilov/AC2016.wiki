@@ -8,6 +8,7 @@
 ## Code review
 
  * https://projecteuler.net/
+ * https://github.com/wayou/t-rex-runner
  
 ## Задание
 Решить 3 любых задачи с Projecteuler на Питоне, закомитить их в репозиторий.
